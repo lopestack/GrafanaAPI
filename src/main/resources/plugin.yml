@@ -1,0 +1,15 @@
+name: GrafanaAPI
+version: 1.0.0
+main: net.lopestack.grafana.GrafanaAPI
+api-version: '1.21'
+author: Lopes
+description: Prometheus metrics exporter for Grafana dashboards.
+commands:
+  grafana:
+    description: GrafanaAPI administration command
+    usage: /grafana <reload|status>
+    permission: grafana.admin
+permissions:
+  grafana.admin:
+    description: Allows administration of GrafanaAPI
+    default: op

@@ -1,0 +1,20 @@
+metrics:
+  enabled: true
+
+http:
+  enabled: true
+  host: 0.0.0.0
+  port: 9100
+  path: /metrics
+
+collection:
+  interval-seconds: 5
+  include-worlds: true
+  include-plugins: true
+
+security:
+  # Optional bearer token. Leave empty to disable authentication.
+  bearer-token: ""
+
+server:
+  name: "spigot-01"
